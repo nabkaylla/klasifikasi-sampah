@@ -15,7 +15,7 @@ from PIL import Image, ImageOps
 # ----------------------------------------------------------
 st.set_page_config(page_title="Klasifikasi Sampah", page_icon="♻️", layout="wide")
 
-MODEL_DIR = Path(__file__).parent / "models"
+MODEL_DIR = Path(__file__).parent
 MODEL_FILES = {
     "CNN (From Scratch)": "model_cnn.keras",
     "Transfer Learning (MobileNetV2)": "model_transfer_learning.keras",
