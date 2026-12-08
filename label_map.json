@@ -1,0 +1,11 @@
+{
+  "kelas": [
+    "anorganik",
+    "b3",
+    "organik"
+  ],
+  "img_size": [
+    224,
+    224
+  ]
+}

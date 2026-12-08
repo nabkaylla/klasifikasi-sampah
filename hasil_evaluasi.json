@@ -1,0 +1,22 @@
+{
+  "CNN (From Scratch)": {
+    "Accuracy": 0.9583333333333334,
+    "Precision": 0.9629629629629629,
+    "Recall": 0.9629629629629629,
+    "F1-Score": 0.9607843137254902,
+    "Waktu Training (detik)": 28.129149913787842,
+    "Jumlah Parameter": 423619.0,
+    "Ukuran Model (MB)": 5.180349,
+    "Waktu Prediksi / gambar (ms)": 21.370347340901695
+  },
+  "Transfer Learning (MobileNetV2)": {
+    "Accuracy": 1.0,
+    "Precision": 1.0,
+    "Recall": 1.0,
+    "F1-Score": 1.0,
+    "Waktu Training (detik)": 44.58013391494751,
+    "Jumlah Parameter": 2422339.0,
+    "Ukuran Model (MB)": 26.55663,
+    "Waktu Prediksi / gambar (ms)": 171.13559246063232
+  }
+}
